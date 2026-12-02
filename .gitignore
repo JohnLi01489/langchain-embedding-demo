@@ -1,0 +1,21 @@
+# 环境变量
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# 本地生成物
+chroma_db/
+local_embeddings_cache.json
+qwen3-emb-0.6b/
+*.log
+
+# 系统文件
+.DS_Store
